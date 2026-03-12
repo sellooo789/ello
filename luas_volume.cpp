@@ -13,4 +13,5 @@ int main() {
     printf("Luas permukaan kubus: %.2f\n", luas);
     printf("Volume kubus        : %.2f\n", volume);
 
+
 }
